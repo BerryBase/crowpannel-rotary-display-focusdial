@@ -2,7 +2,7 @@
 
 A real-world demo for the **Elecrow CrowPanel 1.46" HMI Dial** (SKU `DHR551146D`) — a round ESP32-S3 display with rotary knob, touch screen, and RGB ring.
 
-**[Buy the CrowPanel at Berrybase →](https://www.berrybase.de/elecrow-crowpanel-1-46-hmi-esp32-s3-rotary-display-ips-drehgeber-esphome-home-assistant-5v)** · **[Source code on GitHub →](https://github.com/BerryBase/crowpannel-rotary-display-focusdial)**
+**[Buy the CrowPanel at Berrybase →](https://www.berrybase.de/elecrow-crowpanel-1-46-hmi-esp32-s3-rotary-display-ips-drehgeber-esphome-home-assistant-5v)**
 
 Two modes in one desk gadget:
 
